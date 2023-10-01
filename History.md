@@ -1,0 +1,13 @@
+[A-1: develop equivalent functions for Math.min Math.max operations that will work with bigint](https://github.com/kuzanatoliy/algorithms/issues/15) - Done
+
+[A-2: develop Febonacy order](https://github.com/kuzanatoliy/algorithms/issues/12) - Done
+
+[A-3: develop greatest common divisor](https://github.com/kuzanatoliy/algorithms/issues/11) - Done
+
+[A-4: integrate commitlint](https://github.com/kuzanatoliy/algorithms/issues/21)
+
+[A-5: add a few sorts algorithms (Part 2)](https://github.com/kuzanatoliy/algorithms/issues/19)
+
+[A-6: add a few sorts algorithms](https://github.com/kuzanatoliy/algorithms/issues/18)
+
+[A-7: dynamic programming](https://github.com/kuzanatoliy/algorithms/issues/17)
