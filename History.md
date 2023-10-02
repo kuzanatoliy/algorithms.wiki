@@ -4,7 +4,7 @@
 
 [A-3: develop greatest common divisor](https://github.com/kuzanatoliy/algorithms/issues/11) - Done
 
-[A-4: integrate commitlint](https://github.com/kuzanatoliy/algorithms/issues/21)
+[A-4: integrate global solution of commitlint & prettier & pipelines](https://github.com/kuzanatoliy/algorithms/issues/21) - Done
 
 [A-5: add a few sorts algorithms (Part 2)](https://github.com/kuzanatoliy/algorithms/issues/19)
 
