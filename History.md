@@ -11,3 +11,5 @@
 [A-6: add a few sorts algorithms](https://github.com/kuzanatoliy/algorithms/issues/18)
 
 [A-7: dynamic programming](https://github.com/kuzanatoliy/algorithms/issues/17)
+
+[A-8: add branch cleaning pipeline](https://github.com/kuzanatoliy/algorithms/issues/23)
