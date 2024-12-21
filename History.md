@@ -18,4 +18,4 @@
 
 [A-10: implement function for convertion of rome numbers to arabic numbers and arabic numbers to rome numbers](https://github.com/kuzanatoliy/algorithms/issues/26)
 
-[A11: update dependencies](https://github.com/kuzanatoliy/algorithms/issues/27)
+[A-11: update dependencies](https://github.com/kuzanatoliy/algorithms/issues/27)
