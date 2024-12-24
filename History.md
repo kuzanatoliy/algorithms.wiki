@@ -14,7 +14,7 @@
 
 [A-8: add branch cleaning pipeline](https://github.com/kuzanatoliy/algorithms/issues/23) - Done
 
-[A-9: add MEX function](https://github.com/kuzanatoliy/algorithms/issues/25)
+[A-9: add MEX function](https://github.com/kuzanatoliy/algorithms/issues/25) - Done
 
 [A-10: implement function for convertion of rome numbers to arabic numbers and arabic numbers to rome numbers](https://github.com/kuzanatoliy/algorithms/issues/26)
 
