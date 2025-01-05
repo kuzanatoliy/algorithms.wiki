@@ -21,3 +21,5 @@
 [A-11: update dependencies](https://github.com/kuzanatoliy/algorithms/issues/27)
 
 [A-12: use permissions in pipelines](https://github.com/kuzanatoliy/algorithms/issues/28)
+
+[A-13: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/algorithms/issues/30)
