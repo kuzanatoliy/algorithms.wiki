@@ -23,3 +23,7 @@
 [A-12: use permissions in pipelines](https://github.com/kuzanatoliy/algorithms/issues/28)
 
 [A-13: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/algorithms/issues/30)
+
+[A-14: revise and fix sort algorithms for long arrays](https://github.com/kuzanatoliy/algorithms/issues/31)
+
+[A-15: implement LCM(lowest common miltiple) algorithm](https://github.com/kuzanatoliy/algorithms/issues/32)
