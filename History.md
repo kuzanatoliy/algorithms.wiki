@@ -26,4 +26,4 @@
 
 [A-14: revise and fix sort algorithms for long arrays](https://github.com/kuzanatoliy/algorithms/issues/31) - Done
 
-[A-15: implement LCM(lowest common miltiple) algorithm](https://github.com/kuzanatoliy/algorithms/issues/32)
+[A-15: implement LCM(lowest common miltiple) algorithm](https://github.com/kuzanatoliy/algorithms/issues/32) - Done
