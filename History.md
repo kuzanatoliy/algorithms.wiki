@@ -6,7 +6,7 @@
 
 [A-4: integrate global solution of commitlint & prettier & pipelines](https://github.com/kuzanatoliy/algorithms/issues/21) - Done
 
-[A-5: add a few sorts algorithms (Part 2)](https://github.com/kuzanatoliy/algorithms/issues/19)
+[A-5: add a few sorts algorithms (Part 2)](https://github.com/kuzanatoliy/algorithms/issues/19) - Close
 
 [A-6: add a few sorts algorithms](https://github.com/kuzanatoliy/algorithms/issues/18) - Done
 
