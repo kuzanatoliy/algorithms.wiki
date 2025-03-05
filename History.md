@@ -8,7 +8,7 @@
 
 [A-5: add a few sorts algorithms (Part 2)](https://github.com/kuzanatoliy/algorithms/issues/19)
 
-[A-6: add a few sorts algorithms](https://github.com/kuzanatoliy/algorithms/issues/18)
+[A-6: add a few sorts algorithms](https://github.com/kuzanatoliy/algorithms/issues/18) - Done
 
 [A-7: dynamic programming](https://github.com/kuzanatoliy/algorithms/issues/17)
 
@@ -18,12 +18,12 @@
 
 [A-10: implement function for convertion of rome numbers to arabic numbers and arabic numbers to rome numbers](https://github.com/kuzanatoliy/algorithms/issues/26)
 
-[A-11: update dependencies](https://github.com/kuzanatoliy/algorithms/issues/27)
+[A-11: update dependencies](https://github.com/kuzanatoliy/algorithms/issues/27) - Done
 
-[A-12: use permissions in pipelines](https://github.com/kuzanatoliy/algorithms/issues/28)
+[A-12: use permissions in pipelines](https://github.com/kuzanatoliy/algorithms/issues/28) - Done
 
-[A-13: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/algorithms/issues/30)
+[A-13: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/algorithms/issues/30) - Done
 
-[A-14: revise and fix sort algorithms for long arrays](https://github.com/kuzanatoliy/algorithms/issues/31)
+[A-14: revise and fix sort algorithms for long arrays](https://github.com/kuzanatoliy/algorithms/issues/31) - Done
 
 [A-15: implement LCM(lowest common miltiple) algorithm](https://github.com/kuzanatoliy/algorithms/issues/32)
