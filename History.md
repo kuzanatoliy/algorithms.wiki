@@ -27,3 +27,13 @@
 [A-14: revise and fix sort algorithms for long arrays](https://github.com/kuzanatoliy/algorithms/issues/31) - Done
 
 [A-15: implement LCM(lowest common miltiple) algorithm](https://github.com/kuzanatoliy/algorithms/issues/32) - Done
+
+[A-16: Need to add function for working with triangle number](https://github.com/kuzanatoliy/algorithms/issues/37)
+
+[A-17: Need to get number in Leonardo order](https://github.com/kuzanatoliy/algorithms/issues/38)
+
+[A-18: implement log n function](https://github.com/kuzanatoliy/algorithms/issues/39)
+
+[A-19: implement smoothsort algorithm](https://github.com/kuzanatoliy/algorithms/issues/40)
+
+[A-20: implement introsort algorithm](https://github.com/kuzanatoliy/algorithms/issues/41)
