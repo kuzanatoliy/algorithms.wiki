@@ -28,9 +28,9 @@
 
 [A-15: implement LCM(lowest common miltiple) algorithm](https://github.com/kuzanatoliy/algorithms/issues/32) - Done
 
-[A-16: Need to add function for working with triangle number](https://github.com/kuzanatoliy/algorithms/issues/37)
+[A-16: Need to add function for working with triangle number](https://github.com/kuzanatoliy/algorithms/issues/37) - Done
 
-[A-17: Need to get number in Leonardo order](https://github.com/kuzanatoliy/algorithms/issues/38)
+[A-17: Need to get number in Leonardo order](https://github.com/kuzanatoliy/algorithms/issues/38) - Done
 
 [A-18: implement log n function](https://github.com/kuzanatoliy/algorithms/issues/39)
 
