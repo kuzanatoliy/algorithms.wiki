@@ -37,3 +37,5 @@
 [A-19: implement smoothsort algorithm](https://github.com/kuzanatoliy/algorithms/issues/40)
 
 [A-20: implement introsort algorithm](https://github.com/kuzanatoliy/algorithms/issues/41)
+
+[A-21: stabilize cleaning pipeline](https://github.com/kuzanatoliy/algorithms/issues/45)
