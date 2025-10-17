@@ -41,3 +41,5 @@
 [A-21: stabilize cleaning pipeline](https://github.com/kuzanatoliy/algorithms/issues/45)
 
 [A-22: 2026 year infrastructure update](https://github.com/kuzanatoliy/algorithms/issues/46)
+
+[A-23: investigate updates for npm tokens](https://github.com/kuzanatoliy/algorithms/issues/47)
