@@ -38,8 +38,8 @@
 
 [A-20: implement introsort algorithm](https://github.com/kuzanatoliy/algorithms/issues/41)
 
-[A-21: stabilize cleaning pipeline](https://github.com/kuzanatoliy/algorithms/issues/45)
+[A-21: stabilize cleaning pipeline](https://github.com/kuzanatoliy/algorithms/issues/45) - Done
 
-[A-22: 2026 year infrastructure update](https://github.com/kuzanatoliy/algorithms/issues/46)
+[A-22: 2026 year infrastructure update](https://github.com/kuzanatoliy/algorithms/issues/46) - Done
 
-[A-23: investigate updates for npm tokens](https://github.com/kuzanatoliy/algorithms/issues/47)
+[A-23: investigate updates for npm tokens](https://github.com/kuzanatoliy/algorithms/issues/47) - Done
