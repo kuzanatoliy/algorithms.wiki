@@ -43,3 +43,7 @@
 [A-22: 2026 year infrastructure update](https://github.com/kuzanatoliy/algorithms/issues/46) - Done
 
 [A-23: investigate updates for npm tokens](https://github.com/kuzanatoliy/algorithms/issues/47) - Done
+
+[A-24: Published package is missing dist/sorts/utils, causing require('@kuzanatoliorg/algorithms') to throw](https://github.com/kuzanatoliy/algorithms/issues/50) - Done
+
+[A-25: rewrite deployment process to guarantee correct export](https://github.com/kuzanatoliy/algorithms/issues/51) - Done
